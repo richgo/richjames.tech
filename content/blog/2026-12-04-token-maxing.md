@@ -43,4 +43,4 @@ I hopped over to SLOPCANNON. It was pricier, and it got me going quickly. Thirty
 
 ![Claudia stands behind Ritchie at his workstation in a still from the Token Maxing video.](/img/editorial/token-maxing/workstation-duet.jpg)
 
-I’m not happy with the lip-sync. I’ve yet to get it to keep up with the really fast lyrics.
+I’m not happy with the lip-sync. I’ve yet to get it to keep up with the really fast lyrics. I’m sure it will improve.
