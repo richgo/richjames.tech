@@ -2,6 +2,7 @@
 templateKey: blog-post
 title: "Making the song Token Maxing. Why?!"
 date: "2026-12-04"
+youtubeVideoId: "O54Aqw82zn8"
 description: "How a blog post about quiet quitters, AI vampires and software factories turned into a Eurodance duet featuring Ritchie and Claudia."
 featuredpost: false
 featuredimage: /img/editorial/token-maxing/factory-keys.jpg

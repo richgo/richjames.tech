@@ -14,6 +14,7 @@ export interface FrontMatter {
   featuredimagealt?: string
   tags?: string[]
   linkedinUrl?: string
+  youtubeVideoId?: string
   source?: string
   [key: string]: unknown
 }

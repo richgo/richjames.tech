@@ -48,6 +48,8 @@ export default function BlogPostClient({ post, relatedPosts }: { post: BlogPost;
   const reducedMotion = useReducedMotion()
   const article = useRef<HTMLElement>(null)
   const { frontMatter } = post
+  const youtubeVideoId = frontMatter.youtubeVideoId
+  const hasYouTubeVideo = typeof youtubeVideoId === 'string' && /^[A-Za-z0-9_-]{11}$/.test(youtubeVideoId)
 
   useEffect(() => {
     const handleScroll = () => {
@@ -97,6 +99,22 @@ export default function BlogPostClient({ post, relatedPosts }: { post: BlogPost;
         </div>}
 
         <div className="article-body prose prose-invert max-w-none prose-p:text-slate-300 prose-headings:text-slate-50 prose-strong:text-slate-100 prose-pre:bg-slate-800 prose-pre:border prose-pre:border-slate-700 prose-img:rounded-lg">
+          {hasYouTubeVideo && (
+            <div className="not-prose mb-12">
+              <iframe
+                className="aspect-video min-h-[200px] w-full rounded-lg border border-slate-700"
+                src={`https://www.youtube-nocookie.com/embed/${youtubeVideoId}`}
+                title={`${frontMatter.title} — video player`}
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture; fullscreen"
+                allowFullScreen
+              />
+              <a className="button-text mt-3 underline" href={`https://www.youtube.com/watch?v=${youtubeVideoId}`}>
+                Watch on YouTube
+              </a>
+            </div>
+          )}
           <ReactMarkdown components={markdownComponents}>{post.content}</ReactMarkdown>
         </div>
       </article>
