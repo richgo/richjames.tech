@@ -41,3 +41,5 @@ I cloned Claudia Kit, based on anabology’s open character, then built Ritchie 
 I hopped over to SLOPCANNON. It was pricier, and it got me going quickly. Thirty-two tongue-in-cheek scenes and multiple takes later, the video was ready for YouTube. [SLOPCANNON](https://slop.cc/)
 
 ![Claudia stands behind Ritchie at his workstation in a still from the Token Maxing video.](/img/editorial/token-maxing/workstation-duet.jpg)
+
+I’m happy with the lip-sync overall. I’ve yet to get it to keep up with the really fast lyrics.
